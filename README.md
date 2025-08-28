@@ -1,2 +1,2 @@
 # HAR
-This is my project of HAR
+This is my project of HAR.
